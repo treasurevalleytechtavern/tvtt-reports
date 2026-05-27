@@ -1,0 +1,768 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="generator" content="Backstage Board v0.3">
+  <meta name="report-export-version" content="1">
+  <meta name="report-generated-at" content="2026-05-27T05:12:35">
+  <meta name="privacy-mode" content="noindex-client-link-report">
+  <title>Overland Bar Monthly Digital Recap</title>
+  <link rel="icon" type="image/png" href="https://start.treasurevalleytechtavern.com/assets/Favicon%20Final.png">
+  <link href="https://fonts.googleapis.com/css2?family=Chicle&family=Cute+Font&family=Jersey+15&display=swap" rel="stylesheet">
+  <style>
+
+
+    :root {
+      color-scheme: dark;
+      --font-body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-menu: "Cute Font", Inter, ui-sans-serif, system-ui, sans-serif;
+      --font-ui: var(--font-menu);
+      --font-display: "Jersey 15", ui-sans-serif, system-ui, sans-serif;
+      --bg: #000;
+      --panel: #121212;
+      --panel-2: #171717;
+      --panel-3: #111;
+      --line: rgba(99, 224, 229, 0.22);
+      --line-strong: rgba(99, 224, 229, 0.45);
+      --text: #f4f6f7;
+      --muted: #aeb7bd;
+      --soft: #7c8a91;
+      --cyan: #63e0e5;
+      --cyan-ink: #020809;
+      --yellow: #ffe66d;
+      --shadow: rgba(99, 224, 229, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    body.exported-report-body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px;
+      background:
+        linear-gradient(90deg, rgba(99, 224, 229, 0.06) 1px, transparent 1px),
+        linear-gradient(rgba(99, 224, 229, 0.04) 1px, transparent 1px),
+        var(--bg);
+      background-size: 48px 48px, 48px 48px, auto;
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .exported-report-shell {
+      width: min(1180px, 100%);
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    .exported-report-shell .report-builder,
+    .exported-report-shell #monthlyReportPreview {
+      margin: 0;
+    }
+
+    .panel {
+      min-width: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(18, 18, 18, 0.92);
+      padding: 18px;
+      box-shadow: 0 0 24px rgba(99, 224, 229, 0.08);
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .client-report {
+      display: grid;
+      gap: 20px;
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      padding: 18px;
+      background: rgba(7, 7, 7, 0.96);
+      box-shadow: 0 0 32px rgba(99, 224, 229, 0.1);
+    }
+
+    .report-brand-header {
+      display: grid;
+      grid-template-columns: 104px minmax(0, 1fr) minmax(120px, 170px);
+      gap: 18px;
+      align-items: center;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .report-brand-header h1 {
+      margin: 4px 0 8px;
+      color: var(--cyan);
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      line-height: 0.85;
+      text-shadow: 0 0 18px rgba(99, 224, 229, 0.5);
+    }
+
+    .report-logo-box {
+      min-height: 82px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #050505;
+      padding: 8px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .report-logo-box img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 68px;
+      object-fit: contain;
+    }
+
+    .report-logo-box.client-logo img {
+      max-width: 150px;
+      max-height: 74px;
+    }
+
+    .report-logo-box strong {
+      color: var(--cyan);
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      line-height: 0.95;
+    }
+
+    .eyebrow,
+    .pill,
+    .report-section h2,
+    .client-report h2,
+    .client-report h3,
+    .top-item-card h4,
+    .work-receipt-card strong,
+    .insight-card strong,
+    .compact-card strong {
+      font-family: var(--font-ui);
+    }
+
+    .eyebrow {
+      margin: 0;
+      color: var(--cyan);
+      font-size: 1.45rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px rgba(99, 224, 229, 0.45);
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .report-section,
+    .report-subsection {
+      display: grid;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .report-section h2 {
+      margin: 0;
+      color: var(--cyan);
+      font-size: 2rem;
+      line-height: 1;
+      text-shadow: 0 0 12px rgba(99, 224, 229, 0.36);
+    }
+
+    .report-subsection h3 {
+      margin: 0;
+      color: var(--cyan);
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .report-stat-grid,
+    .quick-stats,
+    .card-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .report-stat-grid,
+    .quick-stats {
+      grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
+    }
+
+    .card-grid {
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    }
+
+    .report-stat-card,
+    .top-item-card,
+    .work-receipt-card,
+    .insight-card,
+    .compact-card {
+      min-width: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(18, 18, 18, 0.92);
+      padding: 14px;
+      box-shadow: 0 0 18px rgba(99, 224, 229, 0.06);
+    }
+
+    .report-stat-card {
+      display: grid;
+      gap: 5px;
+      min-height: 112px;
+    }
+
+    .report-stat-card strong {
+      color: var(--cyan);
+      font-family: var(--font-display);
+      font-size: 2.65rem;
+      line-height: 0.9;
+      text-shadow: 0 0 14px rgba(99, 224, 229, 0.42);
+    }
+
+    .report-stat-card span {
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+
+    .report-stat-card small,
+    .top-content-metrics small {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.2;
+    }
+
+    .top-item-card {
+      display: grid;
+      gap: 10px;
+    }
+
+    .top-item-card h4,
+    .work-receipt-card strong,
+    .insight-card strong,
+    .compact-card strong {
+      margin: 0;
+      color: var(--text);
+      font-size: 1.35rem;
+      line-height: 1.05;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .top-content-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .client-top-tiktok {
+      align-content: start;
+    }
+
+    .client-top-tiktok .top-content-metrics {
+      order: -2;
+      margin: 0;
+    }
+
+    .client-top-tiktok h4 {
+      order: -1;
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      font-weight: 650;
+      white-space: normal;
+      line-height: 1.35;
+    }
+
+    .report-top-tiktoks .card-grid {
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+
+    .top-content-metrics span {
+      display: grid;
+      gap: 2px;
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #050505;
+      padding: 8px;
+    }
+
+    .top-content-metrics strong {
+      color: var(--cyan);
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 0.9;
+    }
+
+    .top-content-action {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px;
+      align-items: stretch;
+    }
+
+    .top-content-action .engagement-stat {
+      min-width: 0;
+    }
+
+    .top-content-action .report-link {
+      align-self: stretch;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    .report-link {
+      justify-self: start;
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      padding: 8px 12px;
+      background: rgba(99, 224, 229, 0.1);
+      color: var(--cyan);
+      font-family: var(--font-ui);
+      font-size: 1.2rem;
+    }
+
+    .pill {
+      display: inline-flex;
+      max-width: 100%;
+      min-height: 30px;
+      align-items: center;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #050505;
+      color: var(--text);
+      padding: 5px 10px;
+      font-size: 1.05rem;
+      line-height: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .mini-bar-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .mini-bar-row,
+    .metric-bar-row {
+      display: grid;
+      grid-template-columns: minmax(90px, 1fr) minmax(120px, 2fr) auto;
+      gap: 10px;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .mini-bar-row > span,
+    .metric-bar-label {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .metric-bar-track {
+      height: 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #030303;
+      overflow: hidden;
+    }
+
+    .metric-bar-track span {
+      display: block;
+      height: 100%;
+      background: var(--cyan);
+      box-shadow: 0 0 12px rgba(99, 224, 229, 0.5);
+    }
+
+    .empty-state {
+      display: grid;
+      gap: 4px;
+      border: 1px dashed var(--line-strong);
+      border-radius: 8px;
+      background: rgba(17, 17, 17, 0.78);
+      color: var(--muted);
+      padding: 20px;
+    }
+
+    .report-export-footer {
+      margin-top: 14px;
+      color: var(--soft);
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      body.exported-report-body { padding: 12px; }
+
+      .panel,
+      .client-report { padding: 14px; }
+
+      .report-brand-header,
+      .report-stat-grid,
+      .quick-stats,
+      .card-grid,
+      .top-content-metrics {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body class="exported-report-body">
+  <main class="view exported-report-shell">
+    <section class="panel report-builder">
+      <div id="monthlyReportPreview">
+    <article class="client-report" id="printableReport">
+      
+    <header class="report-brand-header">
+      <div class="report-logo-box"><img src="https://img1.wsimg.com/isteam/ip/4388d291-5fcc-409d-8363-e903dee11150/TVTT%20-%20Circle%20Logo%20-%20Final.png/:/rs=w:200,h:200,cg:true,m/cr=w:200,h:200/qt=q:95" alt="Treasure Valley Tech Tavern logo"></div>
+      <div>
+        <p class="eyebrow">Monthly Digital Recap</p>
+        <h1>Monthly Digital Recap</h1>
+        <p class="muted">Overland Bar · Apr 26-May 25, 2026 · Generated May 27, 2026</p>
+      </div>
+      <div class="report-logo-box client-logo"><img src="https://events.overlandbar.com/assets/overland-bar-logo-wide.png" alt="Overland Bar logo"></div>
+    </header>
+  
+      <section class="report-section">
+        <h2>Month at a Glance</h2>
+        <div class="report-stat-grid">
+          
+    <div class="report-stat-card">
+      <strong>44,557</strong>
+      <span>TikTok views</span>
+      <small>Account-level Overview total</small>
+    </div>
+  
+          
+    <div class="report-stat-card">
+      <strong>1,422</strong>
+      <span>TikTok engagements</span>
+      <small>Likes + comments + shares</small>
+    </div>
+  
+          
+    <div class="report-stat-card">
+      <strong>73</strong>
+      <span>TikTok follower growth</span>
+      <small>First to last follower count</small>
+    </div>
+  
+          
+          
+          
+    <div class="report-stat-card">
+      <strong>10</strong>
+      <span>Work items completed</span>
+      <small>Client-visible receipts</small>
+    </div>
+  
+        </div>
+      </section>
+      <section class="report-section">
+              <h2>Work Receipts</h2>
+              <div class="card-grid">
+    <article class="work-receipt-card">
+      <strong>Add May the 4th Be With You Karaoke Night to website</strong>
+      <p class="muted">May 3, 2026 · Website · Small</p>
+      <p>Completed: Add May the 4th Be With You Karaoke Night to website</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Setup theme capabilities for songbook</strong>
+      <p class="muted">May 4, 2026 · Event · Large</p>
+      <p>Completed: Setup theme capabilities for songbook</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Monday Night Karaoke</strong>
+      <p class="muted">May 18, 2026 · Camera Ops · Small</p>
+      <p>Completed: Monday Night Karaoke</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Thursday Night Karaoke</strong>
+      <p class="muted">May 14, 2026 · Admin · Small</p>
+      <p>Completed: Thursday Night Karaoke</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Monday Night Karaoke</strong>
+      <p class="muted">May 11, 2026 · Admin · Small</p>
+      <p>Completed: Monday Night Karaoke</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Monday Karaoke - May the 4th Be With You</strong>
+      <p class="muted">May 4, 2026 · Camera Ops · Small</p>
+      <p>Completed: Monday Karaoke - May the 4th Be With You</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Saturday Night Karaoke</strong>
+      <p class="muted">May 2, 2026 · Camera Ops · Small</p>
+      <p>Completed: Saturday Night Karaoke</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Monday Night Karaoke</strong>
+      <p class="muted">Apr 27, 2026 · Admin · Small</p>
+      <p>Completed: Monday Night Karaoke</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Sunday Night Karaoke</strong>
+      <p class="muted">Apr 26, 2026 · Camera Ops · Small</p>
+      <p>Completed: Sunday Night Karaoke</p>
+    </article>
+  
+    <article class="work-receipt-card">
+      <strong>Create social update for May the 4th Be With You Karaoke Night</strong>
+      <p class="muted">May 4, 2026 · Social · Small</p>
+      <p>Completed: Create social update for May the 4th Be With You Karaoke Night</p>
+    </article>
+  </div>
+            </section>
+      
+    <section class="report-section">
+      <h2>TikTok Performance</h2>
+      <h3>Account Performance</h3><div class="quick-stats">
+              
+    <div class="report-stat-card">
+      <strong>44,557</strong>
+      <span>Video views</span>
+      
+    </div>
+  
+              
+    <div class="report-stat-card">
+      <strong>566</strong>
+      <span>Profile views</span>
+      
+    </div>
+  
+              
+    <div class="report-stat-card">
+      <strong>1,289</strong>
+      <span>Likes</span>
+      
+    </div>
+  
+              
+    <div class="report-stat-card">
+      <strong>36</strong>
+      <span>Comments</span>
+      
+    </div>
+  
+              
+    <div class="report-stat-card">
+      <strong>97</strong>
+      <span>Shares</span>
+      
+    </div>
+  
+              
+    <div class="report-stat-card">
+      <strong>1,422</strong>
+      <span>Total engagements</span>
+      
+    </div>
+  
+              
+    <div class="report-stat-card">
+      <strong>3.2%</strong>
+      <span>Engagement rate</span>
+      
+    </div>
+  
+            </div>
+      <h3>Followers</h3>
+    <div class="quick-stats">
+      
+    <div class="report-stat-card">
+      <strong>1,169</strong>
+      <span>Starting followers</span>
+      
+    </div>
+  
+      
+    <div class="report-stat-card">
+      <strong>1,242</strong>
+      <span>Ending followers</span>
+      
+    </div>
+  
+      
+    <div class="report-stat-card">
+      <strong>73</strong>
+      <span>Follower growth</span>
+      
+    </div>
+  
+    </div>
+  
+      
+    <section class="report-subsection">
+      <h3>Audience Snapshot</h3>
+      <div class="report-stat-grid">
+        
+    <div class="report-stat-card">
+      <strong>86%</strong>
+      <span>US audience</span>
+      <small>Share of audience in the United States</small>
+    </div>
+  
+      </div>
+      <h3>Gender</h3>
+    <div class="mini-bar-list">
+      
+            <div class="mini-bar-row">
+              <span>Female</span>
+              <div class="metric-bar-track"><span style="width:100%"></span></div>
+              <strong>56%</strong>
+            </div>
+          
+            <div class="mini-bar-row">
+              <span>Male</span>
+              <div class="metric-bar-track"><span style="width:78.57142857142856%"></span></div>
+              <strong>44%</strong>
+            </div>
+          
+            <div class="mini-bar-row">
+              <span>Other</span>
+              <div class="metric-bar-track"><span style="width:4%"></span></div>
+              <strong>0%</strong>
+            </div>
+          
+    </div>
+  
+    </section>
+  
+      <div class="insight-card"><strong>What this tells us</strong><p>TikTok account-level activity is available for this report range. The TikTok account grew during this report range. Audience gender data is available for this report range.</p></div>
+      <section class="report-subsection report-top-tiktoks">
+              <h3>Top TikToks</h3>
+              <p class="muted">Snapshot totals from the TikTok Content export. These show standout clips, not account-level totals.</p>
+              <div class="card-grid">
+        <article class="top-item-card client-top-tiktok">
+          <p class="muted">2026-05-01 · Snapshot from 2026-05-25</p>
+          <div class="top-content-metrics">
+            <span><strong>2,880</strong><small>Views</small></span>
+            <span><strong>56</strong><small>Likes</small></span>
+            <span><strong>3</strong><small>Comments</small></span>
+            <span><strong>8</strong><small>Shares</small></span>
+            <div class="top-content-action">
+                    <span class="engagement-stat"><strong>2.3%</strong><small>Engagement</small></span>
+                    <a class="report-link" href="https://www.tiktok.com/@overlandbar/video/7632504747324378381" target="_blank" rel="noreferrer">View TikTok clip</a>
+                  </div>
+          </div>
+          <h4>@battlestarkellactica got the whole bar singing along 🎤🍻 If you’re in Boise and think you’re just watching… you’re not safe 😂 Throwback to St. Patrick’s Day at Overland Bar ☘️ Karaoke every night starting at 9 PM 🎤 Happy Hour 1–7 🍺 📍 Boise, Idaho (Boise Bench) #BoiseBench #BoiseBars #BoiseKaraoke #OverlandBar #BoiseNightlife #TreasureValley #DiveBarVibes #NeighborhoodBar #BarLife #IdahoNightlife</h4>
+        </article>
+      
+        <article class="top-item-card client-top-tiktok">
+          <p class="muted">2026-05-13 · Snapshot from 2026-05-25</p>
+          <div class="top-content-metrics">
+            <span><strong>2,862</strong><small>Views</small></span>
+            <span><strong>139</strong><small>Likes</small></span>
+            <span><strong>7</strong><small>Comments</small></span>
+            <span><strong>25</strong><small>Shares</small></span>
+            <div class="top-content-action">
+                    <span class="engagement-stat"><strong>6%</strong><small>Engagement</small></span>
+                    <a class="report-link" href="https://www.tiktok.com/@overlandbar/video/7639068847818968334" target="_blank" rel="noreferrer">View TikTok clip</a>
+                  </div>
+          </div>
+          <h4>A guy starts “Piano Man,” Molly appears with a harmonica, and suddenly it’s a full production. 🎤🎶 #OverlandBar #BoiseBars #BoiseBench #BoiseNightlife #BoiseKaraoke #Neighborhoodbar</h4>
+        </article>
+      
+        <article class="top-item-card client-top-tiktok">
+          <p class="muted">2026-05-08 · Snapshot from 2026-05-25</p>
+          <div class="top-content-metrics">
+            <span><strong>2,212</strong><small>Views</small></span>
+            <span><strong>44</strong><small>Likes</small></span>
+            <span><strong>2</strong><small>Comments</small></span>
+            <span><strong>10</strong><small>Shares</small></span>
+            <div class="top-content-action">
+                    <span class="engagement-stat"><strong>2.5%</strong><small>Engagement</small></span>
+                    <a class="report-link" href="https://www.tiktok.com/@overlandbar/video/7634363583714954510" target="_blank" rel="noreferrer">View TikTok clip</a>
+                  </div>
+          </div>
+          <h4>Just another Friday night #OverlandBar #BoiseBars #boisekaraoke #boisenightlife #BoiseBench</h4>
+        </article>
+      
+        <article class="top-item-card client-top-tiktok">
+          <p class="muted">2026-04-26 · Snapshot from 2026-05-25</p>
+          <div class="top-content-metrics">
+            <span><strong>1,965</strong><small>Views</small></span>
+            <span><strong>61</strong><small>Likes</small></span>
+            <span><strong>3</strong><small>Comments</small></span>
+            <span><strong>1</strong><small>Shares</small></span>
+            <div class="top-content-action">
+                    <span class="engagement-stat"><strong>3.3%</strong><small>Engagement</small></span>
+                    <a class="report-link" href="https://www.tiktok.com/@overlandbar/video/7632506473360166157" target="_blank" rel="noreferrer">View TikTok clip</a>
+                  </div>
+          </div>
+          <h4>When the owner and a regular sing Picture… yeah good luck going after them 😂🎤 One of those duets the whole bar just stops and watches 🎶 Picture by Kid Rock &amp; Sheryl Crow sung by Kurtis &amp; Dove  Karaoke every night starting at 9 PM 🎤 Happy Hour 1–7 🍺 📍 Boise, Idaho (Boise Bench) #BoiseBench #BoiseBars #Neighborhoodbar #DiveBarVibes #OverlandBar #BoiseKaraoke #TreasureValley #DiveBar #BoiseNightlife #BarTok #Boise #BarLife</h4>
+        </article>
+      
+        <article class="top-item-card client-top-tiktok">
+          <p class="muted">2026-05-22 · Snapshot from 2026-05-25</p>
+          <div class="top-content-metrics">
+            <span><strong>1,896</strong><small>Views</small></span>
+            <span><strong>66</strong><small>Likes</small></span>
+            <span><strong>0</strong><small>Comments</small></span>
+            <span><strong>5</strong><small>Shares</small></span>
+            <div class="top-content-action">
+                    <span class="engagement-stat"><strong>3.7%</strong><small>Engagement</small></span>
+                    <a class="report-link" href="https://www.tiktok.com/@overlandbar/video/7634362329290837262" target="_blank" rel="noreferrer">View TikTok clip</a>
+                  </div>
+          </div>
+          <h4>Nights like this 🍻 #OverlandBar #BoiseBars #boisekaraoke #boisenightlife #BoiseBench</h4>
+        </article>
+      </div>
+            </section>
+    </section>
+  
+      
+      <section class="report-section">
+        <h2>Big Little Wins</h2>
+        <div class="card-grid"><article class="insight-card"><strong>Audience grew</strong><span class="pill">TikTok</span><p>Follower count increased by 73 in the selected range.</p></article><article class="insight-card"><strong>Setup theme capabilities for songbook</strong><span class="pill">Event</span><p>Completed: Setup theme capabilities for songbook</p></article></div>
+      </section>
+      
+      
+    </article>
+  </div>
+      <footer class="report-export-footer">Shared client report. Please use the direct link provided by Treasure Valley Tech Tavern.</footer>
+    </section>
+  </main>
+</body>
+</html>
